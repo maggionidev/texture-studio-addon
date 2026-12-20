@@ -1,0 +1,5 @@
+ETAPA 00 — Preparação do modelo V5
+
+Inaplicável ao Texture Studio. A preparação histórica foi realizada e aprovada
+na etapa 01. Consulte 01-ETAPA.txt e agent/context/APPROVALS.md.
+Para retomar, siga AGENTS.md e agent/CONTEXT_POLICY.md.

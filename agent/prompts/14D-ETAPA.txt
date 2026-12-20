@@ -1,0 +1,7 @@
+ETAPA 14D — Ajuda contextual e Blend Modes
+
+Explicar em inglês a função dos controles do Texture Studio ao passar o
+mouse. Acrescentar Blend Modes ao menu de contexto das linhas da pilha e
+editar o canal da camada clicada. Reutilizar os modos existentes e indicar
+quando o tipo de linha não possui mesclagem editável. Validar os dois painéis
+com testes focados nesta sessão.

@@ -1,0 +1,18 @@
+schema_version = "1.0.0"
+id = "maggioni_texture_studio"
+version = "0.39.3"
+name = "Maggioni Texture Studio"
+tagline = "Offline, non-destructive texturing in the 3D Viewport"
+maintainer = "Gabriel Maggioni"
+copyright = ["2026 Gabriel Maggioni"]
+type = "add-on"
+tags = ["Material"]
+blender_version_min = "5.3.0"
+license = ["SPDX:GPL-3.0-or-later"]
+
+[build]
+paths_exclude_pattern = [
+  "__pycache__/",
+  "*.py[cod]",
+  "*.blend1",
+]

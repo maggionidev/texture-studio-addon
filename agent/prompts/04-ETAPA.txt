@@ -1,0 +1,24 @@
+ETAPA 04 — Sistema de camadas
+
+OBJETIVO
+Sistema de camadas conforme a visão do Texture Studio e o estado registrado no roadmap.
+
+DEPENDÊNCIAS
+Etapa 03 aprovada, conforme as dependências e antecipações registradas no roadmap.
+
+ESCOPO
+Fill Layers, criação, renomeação, exclusão, duplicação, reordenação, grupos, visibilidade, opacidade e seleção de canais. Node Groups, composição por canal e cópia entre materiais.
+
+FORA DO ESCOPO E RESTRIÇÕES
+Limite-se ao escopo autorizado e às restrições de AGENTS.md.
+
+CRITÉRIOS DE ACEITAÇÃO
+Valide os resultados observáveis do roteiro abaixo.
+
+TESTES E VALIDAÇÃO
+Três camadas com cores/canais distintos; reordenar, ocultar, duplicar e desfazer; persistência.
+
+ENTREGA
+Registre evidências e limitações, revise o diff, faça commit local e entregue ZIP instalável quando aplicável. Aguarde aprovação.
+
+Siga AGENTS.md e agent/CONTEXT_POLICY.md. Verifique dependências e registre a autorização explícita antes de implementar.

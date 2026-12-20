@@ -1,0 +1,6 @@
+1. Abra este repositório no Codex. A preparação histórica foi concluída na etapa 01.
+2. Para retomar, use RETOMAR de agent/EXEMPLOS.txt. Os caminhos destas instruções são relativos à raiz do repositório. Consulte agent/CONTEXT_POLICY.md.
+3. Use agent/context/ROADMAP.md para identificar a etapa e autorize explicitamente a execução correspondente.
+4. Revise a entrega e identifique a etapa e a versão na aprovação ou rejeição. A aprovação não autoriza a execução seguinte.
+
+Na recuperação de contexto, use leitura seletiva, checkpoints e saídas de ferramentas proporcionais à tarefa.

@@ -1,0 +1,9 @@
+ETAPA 14B — Imagem e máscara em Fill Layer
+
+Adicionar Import Image ao menu de contexto da Fill Layer existente. Usar a
+imagem como Base Color com UV e empacotamento, preservando a camada, a máscara,
+os demais canais e os Blend Modes. Respeitar ligações externas.
+Adicionar Mask to Fill Layer abaixo de Export Mask as PNG. Criar no topo da
+pilha uma Fill Layer personalizável com cópia independente da máscara ativa,
+incluindo fontes procedurais, combinações, inversões e Paint Masks.
+Validar edição, preservação da origem e persistência no Blender.

@@ -1,0 +1,30 @@
+ETAPA 14 — Bake unificado PBR
+
+OBJETIVO
+Bake unificado PBR conforme a visão do Texture Studio e o estado registrado no roadmap.
+
+DEPENDÊNCIAS
+Etapa 13 aprovada, conforme as dependências e antecipações registradas no roadmap.
+
+ESCOPO
+Cycles: consolidar camadas, pinturas, máscaras, procedurais, decalques e textos em Base Color sem iluminação, Roughness, Metallic, Normal tangente, AO, Height, Emission, Alpha. Extração por emissão temporária quando necessária. Resoluções 512–8K, formatos, profundidade, margem, samples, canais, nomes e pasta. Validação UV, progresso, cancelamento quando possível, restauração segura, material final e preservação original.
+
+Oferecer a pilha composta e a camada selecionada como origens de bake no Workspace e na barra N. O bake isolado usa os canais e a cobertura da camada selecionada e preserva máscara e opacidade no mapa de cobertura quando aplicável. A pilha composta mantém o resultado da mesclagem entre camadas. Reutilizar as duas origens na exportação PBR da etapa 16.
+
+Mesclar camadas: selecionar um intervalo consecutivo na pilha e criar uma única Fill Layer com os canais PBR e a cobertura resultantes, incluindo máscaras e opacidade. Manter as originais editáveis e desativar sua contribuição ao aplicar a camada resultante, evitando aplicar a composição duas vezes. Usar os mesmos dados e o mesmo operador no Workspace Texture Studio e na barra N. Se a combinação não puder ser reproduzida com fidelidade em uma Fill Layer, informar o motivo e preservar a pilha.
+
+Apply Mask: incorporar a máscara selecionada à cobertura da camada ativa, mantendo sua aparência, opacidade e contribuição nos canais PBR. Desativar a máscara original após aplicar, preservando-a para edição. Usar o mesmo operador no Workspace Texture Studio e na barra N. Validar que o resultado conserva áreas transparentes, opacas e parcialmente cobertas, sem aplicar a máscara duas vezes, e que desfazer restaura o estado anterior.
+
+FORA DO ESCOPO E RESTRIÇÕES
+Limite-se ao escopo autorizado e às restrições de AGENTS.md.
+
+CRITÉRIOS DE ACEITAÇÃO
+Valide os resultados observáveis do roteiro abaixo.
+
+TESTES E VALIDAÇÃO
+Material complexo; comparar original e reconstruído, verificar pixels, resolução, espaços de cor e mapas não vazios; testar falha/restauração. Usar duas camadas com cores distintas e verificar se o bake isolado contém apenas a contribuição da camada selecionada, incluindo sua cobertura. Começar em baixa resolução.
+
+ENTREGA
+Registre evidências e limitações, revise o diff, faça commit local e entregue ZIP instalável quando aplicável. Aguarde aprovação.
+
+Siga AGENTS.md e agent/CONTEXT_POLICY.md. Verifique dependências e registre a autorização explícita antes de implementar.

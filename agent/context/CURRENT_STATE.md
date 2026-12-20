@@ -1,0 +1,15 @@
+# Estado atual
+
+> **Repositório novo:** em 2026-12-20 o projeto recomeçou com um único commit, sem o histórico anterior. Os códigos de commit, branches, tags e releases citados até essa data pertencem ao repositório antigo. Os manuais em PDF da 0.29.0 também ficaram nele.
+
+- **Repositório limpo — Aguardando publicação, 2026-12-20.** Pedido nesta conversa (identificador indisponível): «vou mandar limpo pra um novo repo», com `logs/`, `agent/`, `AGENTS.md` e `CLAUDE.md` mantidos por instrução do usuário. Código da extensão sem mudanças, versão 0.39.3. Próxima ação: receber o endereço do repositório novo para o push.
+- **Organização do repositório — Aprovada em 2026-12-20 (`0667068`). Aprovação e autorização de integração e publicação nesta conversa (identificador indisponível): «Merge e push».** Versão do produto mantida em **0.39.3**; base `35b542c`, branch `chore/repo-cleanup`.
+- **Autorização:** mensagem do usuário nesta sessão, sem identificador disponível: «Termine a organização do repositório Maggioni Texture Studio em C:\dev\texture-studio (Windows).» Especificação identificável: itens 1–15, Outros problemas, Regras, Testes e Entrega da mesma mensagem. É manutenção extraordinária expressamente autorizada, sem avanço das etapas numeradas; não há novo caminho em `agent/prompts/` para este pedido.
+- **Continuação:** itens 1 a 10 da auditoria, autorizados nesta conversa (identificador indisponível): «beleza, pode mecher, mas seja rapido». Autorização operacional encerrada na entrega.
+- **Escopo:** restaurar Git, preservar backups, retirar capturas e output do índice, corrigir documentação/créditos/licenciamento dos scripts e testes, ajustar apenas a preparação dos testes e validar antes/depois. Não modificar comportamento da extensão, PDFs, release remota ou histórico; não fazer merge/push.
+- **Base confirmada:** 512 arquivos idênticos aos blobs de HEAD; índice reconciliado e limpo antes da implementação. Backups externos de 363 PNGs e um `.blend` conferidos por SHA-256. Build base aprovado pelo validador instalado do Blender 5.3.0. Testes em perfis isolados; sessão MCP original apenas inspecionada.
+- **Histórico integral:** [estado anterior](CURRENT_STATE_HISTORY.md), no mesmo diretório para preservar os links relativos; [aprovações](APPROVALS.md), [roadmap](ROADMAP.md), [desenvolvimento](../../logs/DEVELOPMENT_LOG.md) e [testes](../../logs/TEST_LOG.md).
+- **Aprovação anterior:** 0.39.3 aprovada em 2026-12-13, implementação `0a1eca3`, integração `4ae5a07`; registros anteriores preservados sem reinterpretar estados históricos.
+- **Entrega:** commits `50f1d3d` e `6443a89`, com os registros finais em commit posterior. Build e testes em segundo plano em [testes](../../logs/TEST_LOG.md) e no [relatório](../../logs/REPOSITORY_CLEANUP.md).
+- **Ajuste do teste de bake:** commit `0667068`, autorizado nesta conversa (identificador indisponível): «Pode commitar».
+- **Pendências:** confirmar origens/licenças dos recursos e a preferência sobre `agent/` e logs textuais. Etapa 15 (atlas) continua planejada e sem autorização; latência Eevee permanece pendente. Próxima ação permitida: aguardar nova instrução.

@@ -1,0 +1,25 @@
+ETAPA 07 — Pintura e borracha
+
+OBJETIVO
+Pintura e borracha conforme a visão do Texture Studio e o estado registrado no roadmap.
+
+DEPENDÊNCIAS
+Etapa 06 aprovada, conforme as dependências e antecipações registradas no roadmap.
+
+ESCOPO
+Paint Layers e Paint Masks com Texture Paint nativo, imagem transparente ou valores adequados, resolução selecionável, UV, seleção automática do alvo, pintura 3D/2D, pincel (cor, tamanho, força, falloff), borracha, preto/branco para máscaras. Salvar/empacotar imagens. Priorizar Base Color e máscaras; outros canais em subetapas.
+
+FORA DO ESCOPO E RESTRIÇÕES
+Limite-se ao escopo autorizado e às restrições de AGENTS.md.
+
+CRITÉRIOS DE ACEITAÇÃO
+Valide os resultados observáveis do roteiro abaixo.
+
+TESTES E VALIDAÇÃO
+Pintar e apagar camada sem afetar outras; revelar material PBR via máscara; salvar/reabrir sem perder pintura. Se MCP não simular pincelada, exigir teste manual.
+Integre as ferramentas à viewport e à barra de ferramentas nativa do Workspace Texture Studio. Mantenha pela barra N o acesso ao alvo e aos controles da camada. Confira se a seleção e o resultado da pintura acompanham as duas interfaces e persistem ao alternar o Workspace.
+
+ENTREGA
+Registre evidências e limitações, revise o diff, faça commit local e entregue ZIP instalável quando aplicável. Aguarde aprovação.
+
+Siga AGENTS.md e agent/CONTEXT_POLICY.md. Verifique dependências e registre a autorização explícita antes de implementar.

@@ -1,0 +1,7 @@
+ETAPA 14A — Exportar máscara PNG
+
+Adicionar Export Mask as PNG abaixo de Apply Mask no Workspace e na barra N.
+Exportar apenas a máscara combinada da camada ativa nas UVs de renderização,
+incluindo Paint Mask, fontes procedurais, combinações e inversões. Permitir escolher
+resolução, profundidade de 8 ou 16 bits e destino. Preservar a camada e a cena.
+Validar PNG, conteúdo, importação como máscara e regressão do bake PBR.

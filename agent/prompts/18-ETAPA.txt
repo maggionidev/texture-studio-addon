@@ -1,0 +1,24 @@
+ETAPA 18 — Empacotamento final
+
+OBJETIVO
+Empacotamento final conforme a visão do Texture Studio e o estado registrado no roadmap.
+
+DEPENDÊNCIAS
+Etapa 17 aprovada, conforme as dependências e antecipações registradas no roadmap.
+
+ESCOPO
+Validar manifesto, build reproduzível, ZIP sem caches/testes/segredos, assets incluídos, versão semântica, README e guias completos. Testar instalação limpa, atualização, desinstalação. Tag estável somente após aprovação.
+
+FORA DO ESCOPO E RESTRIÇÕES
+Limite-se ao escopo autorizado e às restrições de AGENTS.md.
+
+CRITÉRIOS DE ACEITAÇÃO
+Valide os resultados observáveis do roteiro abaixo.
+
+TESTES E VALIDAÇÃO
+Instalação limpa e fluxo completo: material, camadas, procedural, máscara, pintura, balde, decalque, texto, preset, bake e exportação. Registrar pendências reais.
+
+ENTREGA
+Registre evidências e limitações, revise o diff, faça commit local e entregue ZIP instalável quando aplicável. Aguarde aprovação.
+
+Siga AGENTS.md e agent/CONTEXT_POLICY.md. Verifique dependências e registre a autorização explícita antes de implementar.

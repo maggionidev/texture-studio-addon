@@ -1,0 +1,25 @@
+ETAPA 06 — Texturas procedurais
+
+OBJETIVO
+Texturas procedurais conforme a visão do Texture Studio e o estado registrado no roadmap.
+
+DEPENDÊNCIAS
+Etapa 05 aprovada, conforme as dependências e antecipações registradas no roadmap.
+
+ESCOPO
+Noise, Voronoi, Wave, Brick, Gradient, White Noise, Checker, Magic conforme versão. Sliders de escala, detalhe, contraste, distorção, cores, intensidade, relevo, Color Ramp e parâmetros específicos. Combinação de padrões, UV, Object, Generated e triplanar quando aplicável; escala, rotação e offset.
+
+FORA DO ESCOPO E RESTRIÇÕES
+Limite-se ao escopo autorizado e às restrições de AGENTS.md.
+
+CRITÉRIOS DE ACEITAÇÃO
+Valide os resultados observáveis do roteiro abaixo.
+
+TESTES E VALIDAÇÃO
+Alterar sliders sem abrir nodes; combinação e projeções visíveis; verificar atualização incremental e bake simples de prova.
+Na 06B, disponibilize os novos controles do Procedural no inspetor do Workspace Texture Studio e na barra N. Teste a edição nos dois sentidos com o mesmo material e confira a atualização da viewport e dos controles sem trocar de aba.
+
+ENTREGA
+Registre evidências e limitações, revise o diff, faça commit local e entregue ZIP instalável quando aplicável. Aguarde aprovação.
+
+Siga AGENTS.md e agent/CONTEXT_POLICY.md. Verifique dependências e registre a autorização explícita antes de implementar.

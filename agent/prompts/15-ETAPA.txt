@@ -1,0 +1,24 @@
+ETAPA 15 — Consolidação e atlas
+
+OBJETIVO
+Consolidação e atlas conforme a visão do Texture Studio e o estado registrado no roadmap.
+
+DEPENDÊNCIAS
+Etapa 14 aprovada, conforme as dependências e antecipações registradas no roadmap.
+
+ESCOPO
+Consolidar múltiplos materiais de um objeto e, em subetapa, múltiplos objetos sem união destrutiva. UV de bake separado, margens, detecção de sobreposição, geração opcional mediante confirmação, aplicação opcional do material final.
+
+FORA DO ESCOPO E RESTRIÇÕES
+Limite-se ao escopo autorizado e às restrições de AGENTS.md.
+
+CRITÉRIOS DE ACEITAÇÃO
+Valide os resultados observáveis do roteiro abaixo.
+
+TESTES E VALIDAÇÃO
+Objeto com vários materiais; atlas sem sobreposição indesejada; original e UVs preservados; teste de objetos múltiplos.
+
+ENTREGA
+Registre evidências e limitações, revise o diff, faça commit local e entregue ZIP instalável quando aplicável. Aguarde aprovação.
+
+Siga AGENTS.md e agent/CONTEXT_POLICY.md. Verifique dependências e registre a autorização explícita antes de implementar.

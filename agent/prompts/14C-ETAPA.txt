@@ -1,0 +1,7 @@
+ETAPA 14C — Bucket Fill persistente
+
+Manter a seleção do Bucket Fill e do método durante cliques sucessivos na
+viewport ou no Editor de Imagem. Encerrar ao desmarcar Bucket Fill, pressionar
+Esc ou perder o alvo. Cada preenchimento altera a imagem e registra seu próprio
+passo de desfazer. Preservar os modos de execução imediata e o acesso pelo
+Workspace Texture Studio e pela barra N.

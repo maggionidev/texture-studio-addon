@@ -1,0 +1,24 @@
+ETAPA 03 — Materiais PBR
+
+OBJETIVO
+Materiais PBR conforme a visão do Texture Studio e o estado registrado no roadmap.
+
+DEPENDÊNCIAS
+Etapa 02 aprovada, conforme as dependências e antecipações registradas no roadmap.
+
+ESCOPO
+Crie material gerenciado com Principled BSDF, IDs persistentes, Base Color, Roughness, Metallic, Normal, Height, AO, Emission, Alpha. Trate AO/Height como auxiliares, espaços de cor e preservação de material anterior.
+
+FORA DO ESCOPO E RESTRIÇÕES
+Limite-se ao escopo autorizado e às restrições de AGENTS.md.
+
+CRITÉRIOS DE ACEITAÇÃO
+Valide os resultados observáveis do roteiro abaixo.
+
+TESTES E VALIDAÇÃO
+Criar material em esfera/cubo, alterar canais, salvar/reabrir, verificar nodes e aparência.
+
+ENTREGA
+Registre evidências e limitações, revise o diff, faça commit local e entregue ZIP instalável quando aplicável. Aguarde aprovação.
+
+Siga AGENTS.md e agent/CONTEXT_POLICY.md. Verifique dependências e registre a autorização explícita antes de implementar.

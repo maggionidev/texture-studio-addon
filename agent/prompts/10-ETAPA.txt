@@ -1,0 +1,24 @@
+ETAPA 10 — Textos personalizados
+
+OBJETIVO
+Textos personalizados conforme a visão do Texture Studio e o estado registrado no roadmap.
+
+DEPENDÊNCIAS
+Etapa 09 aprovada, conforme as dependências e antecipações registradas no roadmap.
+
+ESCOPO
+Text Layer com conteúdo editável, fonte, alinhamento, espaçamento, tamanho, cor, posição, rotação, opacidade, emissão, roughness, metallic e relevo. Reutilizar sistema de decalques; imagem transparente gerada localmente é abordagem possível.
+
+FORA DO ESCOPO E RESTRIÇÕES
+Limite-se ao escopo autorizado e às restrições de AGENTS.md.
+
+CRITÉRIOS DE ACEITAÇÃO
+Valide os resultados observáveis do roteiro abaixo.
+
+TESTES E VALIDAÇÃO
+Criar número de série, editar texto/fonte e conferir posicionamento, persistência e bake de prova.
+
+ENTREGA
+Registre evidências e limitações, revise o diff, faça commit local e entregue ZIP instalável quando aplicável. Aguarde aprovação.
+
+Siga AGENTS.md e agent/CONTEXT_POLICY.md. Verifique dependências e registre a autorização explícita antes de implementar.

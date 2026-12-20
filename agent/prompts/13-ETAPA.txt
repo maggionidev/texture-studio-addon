@@ -1,0 +1,28 @@
+ETAPA 13 — Importação PBR
+
+OBJETIVO
+Importação PBR conforme a visão do Texture Studio e o estado registrado no roadmap.
+
+DEPENDÊNCIAS
+Etapa 12 aprovada, conforme as dependências e antecipações registradas no roadmap.
+
+ESCOPO
+Importar um conjunto de mapas PBR a partir de uma pasta ou ZIP local. Aceitar arrastar e soltar no Workspace Texture Studio e oferecer um seletor de pasta ou ZIP pela barra N. Os dois pontos de acesso usam o mesmo importador. O ZIP pode ser importado diretamente, com validação dos arquivos antes de criar ou alterar dados no Blender.
+
+Detectar Albedo/BaseColor/Diffuse, Roughness/Glossiness, Metallic/Metalness, Normal, Height/Displacement, AO, Emission e Opacity. Mostrar os mapas detectados e permitir ajustes manuais dos canais, dos espaços de cor e da inversão de Glossiness.
+
+Oferecer três destinos. Criar um material Texture Studio pronto para uso no objeto, adicionar uma Fill Layer ao material ativo ou usar um mapa escolhido do conjunto como máscara da camada selecionada. Na máscara, mostrar a cobertura em escala de cinza e manter o tratamento de mapa escalar. Preserve as camadas existentes e integre o conjunto à biblioteca de presets quando o usuário escolher salvá-lo.
+
+FORA DO ESCOPO E RESTRIÇÕES
+Limite-se ao escopo autorizado e às restrições de AGENTS.md.
+
+CRITÉRIOS DE ACEITAÇÃO
+Valide os resultados observáveis do roteiro abaixo.
+
+TESTES E VALIDAÇÃO
+Importar o mesmo conjunto por pasta e ZIP com nomes variados e mapas ausentes. Exercitar arrastar e soltar e o seletor da barra N. Conferir canais e aparência do material criado, a nova Fill Layer na pilha e a cobertura da máscara escolhida. Verificar avisos, preservação das camadas preexistentes e persistência depois de reabrir o .blend.
+
+ENTREGA
+Registre evidências e limitações, revise o diff, faça commit local e entregue ZIP instalável quando aplicável. Aguarde aprovação.
+
+Siga AGENTS.md e agent/CONTEXT_POLICY.md. Verifique dependências e registre a autorização explícita antes de implementar.

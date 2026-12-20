@@ -1,0 +1,35 @@
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.venv/
+venv/
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.blend[0-9]*
+*.bak
+*~
+/build/
+/dist/*
+!/dist/.gitkeep
+*.zip
+*.egg-info/
+
+# Local evidence and generated output (keep backups outside the repository).
+/logs/screenshots/
+/output/
+
+# Operating systems and editors.
+.DS_Store
+._*
+Thumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+.idea/
+.vscode/
+*.swp
+*.swo

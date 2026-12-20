@@ -1,0 +1,26 @@
+ETAPA 12 — Biblioteca e presets
+
+OBJETIVO
+Biblioteca e presets conforme a visão do Texture Studio e o estado registrado no roadmap.
+
+DEPENDÊNCIAS
+Etapa 11 aprovada, conforme as dependências e antecipações registradas no roadmap.
+
+ESCOPO
+Salvar/importar/exportar presets de material, camada e máscara; pesquisa, categorias, duplicação, exclusão, miniaturas se viável. Presets procedurais de madeira, concreto, plástico, borracha, metal escovado/pintado/polido, ferrugem, pedra, tecido, poeira, sujeira, arranhões. Sem recursos de licença restritiva.
+
+Permitir criar e salvar materiais próprios como presets locais com prévia em esfera na biblioteca inferior do Workspace. Ao arrastar um preset de material sobre um modelo na viewport, usar o objeto sob o cursor e criar automaticamente uma Fill Layer no material de destino, preservando as camadas da pilha. Na barra N, oferecer a aplicação do mesmo preset como Fill Layer pela mesma operação.
+
+FORA DO ESCOPO E RESTRIÇÕES
+Limite-se ao escopo autorizado e às restrições de AGENTS.md.
+
+CRITÉRIOS DE ACEITAÇÃO
+Valide os resultados observáveis do roteiro abaixo.
+
+TESTES E VALIDAÇÃO
+Salvar um preset de material personalizado e conferir a prévia em esfera. Em outro arquivo, arrastá-lo sobre um objeto com camadas existentes e confirmar que foi criada uma Fill Layer editável com a aparência do preset. Confirmar a mesma aplicação pela barra N. Alterar os ajustes da camada e verificar que a pilha anterior e o preset original foram preservados.
+
+ENTREGA
+Registre evidências e limitações, revise o diff, faça commit local e entregue ZIP instalável quando aplicável. Aguarde aprovação.
+
+Siga AGENTS.md e agent/CONTEXT_POLICY.md. Verifique dependências e registre a autorização explícita antes de implementar.

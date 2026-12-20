@@ -1,0 +1,9 @@
+RETOMAR: Siga AGENTS.md e agent/CONTEXT_POLICY.md. Informe o estado atual e só continue trabalho explicitamente autorizado.
+
+EXECUTE: ETAPA NN. Use agent/prompts/NN-ETAPA.txt. Registre a autorização e confira as dependências.
+
+APROVADO: ETAPA NN, versão X. Registre a aprovação e aguarde minha próxima instrução.
+
+REJEITADO: ETAPA NN, versão X. Descreva o problema observado. Corrija somente o ponto indicado, teste e reapresente.
+
+Na recuperação de contexto, use leitura seletiva, checkpoints e saídas de ferramentas proporcionais à tarefa.

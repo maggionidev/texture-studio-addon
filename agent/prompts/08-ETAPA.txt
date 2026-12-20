@@ -1,0 +1,24 @@
+ETAPA 08 — Balde seletivo
+
+OBJETIVO
+Balde seletivo conforme a visão do Texture Studio e o estado registrado no roadmap.
+
+DEPENDÊNCIAS
+Etapa 07 aprovada, conforme as dependências e antecipações registradas no roadmap.
+
+ESCOPO
+Polygon Fill, Mesh Fill por componente conectado, UV Island Fill, Selection Fill, Full Fill e Flood Fill 2D por tolerância. Raycast, conectividade e rasterização UV robusta para triângulos, quads e n-gons; adicionar/remover, undo, margens e aviso de UV sobreposta. Preencher cor ou máscara de material editável; considerar atributos quando compatível.
+
+FORA DO ESCOPO E RESTRIÇÕES
+Limite-se ao escopo autorizado e às restrições de AGENTS.md.
+
+CRITÉRIOS DE ACEITAÇÃO
+Valide os resultados observáveis do roteiro abaixo.
+
+TESTES E VALIDAÇÃO
+Modelo com peças desconectadas e ilhas UV; preencher uma face/peça/ilha sem afetar demais; teste flood fill, sobreposição e undo.
+
+ENTREGA
+Registre evidências e limitações, revise o diff, faça commit local e entregue ZIP instalável quando aplicável. Aguarde aprovação.
+
+Siga AGENTS.md e agent/CONTEXT_POLICY.md. Verifique dependências e registre a autorização explícita antes de implementar.

@@ -1,0 +1,26 @@
+MODELO NÃO EXECUTÁVEL — Copie para NN-ETAPA.txt (a partir de 01) e preencha os campos. Não é autorização.
+
+ETAPA [NN] — [Título]
+
+OBJETIVO
+[Resultado esperado e relação com PROJECT_VISION.md/requisitos.]
+
+DEPENDÊNCIAS
+[Etapas anteriores aprovadas, requisitos, versões e pré-condições.]
+
+ESCOPO
+[Funcionalidades e módulos afetados, quando conhecidos.]
+
+FORA DO ESCOPO E RESTRIÇÕES
+[O que não alterar; compatibilidade, segurança, dados e limites.]
+
+CRITÉRIOS DE ACEITAÇÃO
+[Condições observáveis e verificáveis, com IDs se útil.]
+
+TESTES E VALIDAÇÃO
+[Testes automatizados, integração, regressão, MCP quando aplicável e roteiro manual com resultados esperados.]
+
+ENTREGA
+[Artefatos, documentação afetada, limitações e evidências esperadas.]
+
+Siga AGENTS.md e agent/CONTEXT_POLICY.md. Valide autorização explícita e dependências antes de implementar. Registre a autorização, implemente somente o escopo, teste, revise o diff, documente e faça commit local conforme as regras. Apresente a entrega e aguarde aprovação humana; não avance automaticamente.

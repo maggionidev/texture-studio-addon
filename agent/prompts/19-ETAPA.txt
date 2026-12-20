@@ -1,0 +1,33 @@
+ETAPA 19 — Expansão incremental da biblioteca de presets
+
+OBJETIVO
+Expansão incremental da biblioteca de presets conforme a visão do Texture Studio e o estado registrado no roadmap.
+
+DEPENDÊNCIAS
+Etapa 18 aprovada e nova instrução explícita. Consulte agent/prompts/12-ETAPA.txt. Execute uma subetapa por entrega, com nova aprovação e instrução antes da próxima.
+
+ESCOPO
+Reutilize o painel Library, o formato de presets e os recursos desenvolvidos até a distribuição. Organize as coleções por categoria, com nomes que indiquem acabamento ou uso. Use recursos originais ou com licença compatível com a distribuição offline. Documente origem e licença dos recursos incluídos.
+
+19A — Materiais PBR
+Crie variações com diferenças visíveis de acabamento, como concreto liso e poroso, ferrugem pontual e avançada sobre metal, madeira clara e escura com veio ajustável. Exponha os parâmetros pertinentes, como escala, cor, rugosidade, relevo e intensidade da corrosão.
+
+19B — Acabamentos e máscaras
+Crie presets de desgaste em bordas, lascas, riscos, poeira e sujeira nas reentrâncias. Permita combinar esses efeitos com materiais existentes, com ajustes de cobertura, escala e intensidade. Documente as dependências de geometria, textura ou mapas de cada efeito.
+
+19C — Padrões repetíveis
+Crie grades, grelhas, perfurações, faixas industriais e padrões geométricos. Quando aplicável, ofereça o padrão como máscara para reutilizar em outras camadas. Exponha escala ou repetição, orientação e espessura conforme o desenho.
+
+FORA DO ESCOPO E RESTRIÇÕES
+Limite-se ao escopo autorizado e às restrições de AGENTS.md.
+
+CRITÉRIOS DE ACEITAÇÃO
+Valide os resultados observáveis do roteiro abaixo.
+
+TESTES E VALIDAÇÃO
+Para cada subetapa, aplique todos os presets da entrega a cenas de teste adequadas. Use plano e cubo como referência e inclua uma superfície curva quando a projeção ou repetição for relevante. Compare as variações em Material Preview, ajuste os controles e reabra o .blend para conferir persistência. Verifique que aplicar ou editar o preset preserva as camadas existentes e o preset original. Confira a continuidade dos padrões repetíveis e inspecione amostras dos canais PBR pertinentes no bake de prova.
+
+ENTREGA
+Rode testes automatizados e de regressão da biblioteca. Valide a instalação ou atualização com o ZIP e confirme a disponibilidade dos presets offline. Verifique desempenho e aparência com o Blender MCP quando possível. Registre as evidências e limitações, revise o diff, faça commit local e entregue o ZIP da subetapa. Termine em AGUARDANDO APROVAÇÃO.
+
+Siga AGENTS.md e agent/CONTEXT_POLICY.md. Verifique dependências e registre a autorização explícita antes de implementar.

@@ -1,0 +1,24 @@
+ETAPA 01 — Preparação do projeto
+
+OBJETIVO
+Preparação do projeto conforme a visão do Texture Studio e o estado registrado no roadmap.
+
+DEPENDÊNCIAS
+Preparação histórica inicial, aprovada.
+
+ESCOPO
+Inspecione diretório, versão Blender e MCP; confirme execução Python, captura de viewport, Cycles/Eevee e limitações. Inicialize Git, .gitignore, diretórios, docs e logs. Defina arquitetura e compatibilidade. Crie roteiro de teste e primeiro commit. Não implemente addon ainda.
+
+FORA DO ESCOPO E RESTRIÇÕES
+Limite-se ao escopo autorizado e às restrições de AGENTS.md.
+
+CRITÉRIOS DE ACEITAÇÃO
+Valide os resultados observáveis do roteiro abaixo.
+
+TESTES E VALIDAÇÃO
+Estrutura e documentos existem; git status e histórico verificados; capacidades MCP registradas; nenhum arquivo do usuário alterado.
+
+ENTREGA
+Registre evidências e limitações, revise o diff, faça commit local e entregue ZIP instalável quando aplicável. Aguarde aprovação.
+
+Siga AGENTS.md e agent/CONTEXT_POLICY.md. Verifique dependências e registre a autorização explícita antes de implementar.

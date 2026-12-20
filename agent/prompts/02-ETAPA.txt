@@ -1,0 +1,24 @@
+ETAPA 02 — Fundação e interface
+
+OBJETIVO
+Fundação e interface conforme a visão do Texture Studio e o estado registrado no roadmap.
+
+DEPENDÊNCIAS
+Etapa 01 aprovada, conforme as dependências e antecipações registradas no roadmap.
+
+ESCOPO
+Crie addon registrável, manifesto compatível, painel N com quatro seções e scripts build/test. Implemente registro/desregistro e recarga segura. Não crie botões fictícios.
+
+FORA DO ESCOPO E RESTRIÇÕES
+Limite-se ao escopo autorizado e às restrições de AGENTS.md.
+
+CRITÉRIOS DE ACEITAÇÃO
+Valide os resultados observáveis do roteiro abaixo.
+
+TESTES E VALIDAÇÃO
+ZIP instala e ativa; painel aparece; desativação e reativação sem erros; teste em cena separada.
+
+ENTREGA
+Registre evidências e limitações, revise o diff, faça commit local e entregue ZIP instalável quando aplicável. Aguarde aprovação.
+
+Siga AGENTS.md e agent/CONTEXT_POLICY.md. Verifique dependências e registre a autorização explícita antes de implementar.

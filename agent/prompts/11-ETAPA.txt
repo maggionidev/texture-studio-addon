@@ -1,0 +1,24 @@
+ETAPA 11 — Filtros e efeitos
+
+OBJETIVO
+Filtros e efeitos conforme a visão do Texture Studio e o estado registrado no roadmap.
+
+DEPENDÊNCIAS
+Etapa 10 aprovada, conforme as dependências e antecipações registradas no roadmap.
+
+ESCOPO
+Brilho, contraste, saturação, inversão, Color Ramp, remapeamento, limiares e suavização quando viável. Máscaras de desgaste, cavidades, altura, poeira, sujeira, ferrugem e arranhões. Documentar diferenças Cycles/Eevee e aproximações.
+
+FORA DO ESCOPO E RESTRIÇÕES
+Limite-se ao escopo autorizado e às restrições de AGENTS.md.
+
+CRITÉRIOS DE ACEITAÇÃO
+Valide os resultados observáveis do roteiro abaixo.
+
+TESTES E VALIDAÇÃO
+Material de metal pintado com desgaste e sujeira, filtros independentes, comparação visual e teste de bake.
+
+ENTREGA
+Registre evidências e limitações, revise o diff, faça commit local e entregue ZIP instalável quando aplicável. Aguarde aprovação.
+
+Siga AGENTS.md e agent/CONTEXT_POLICY.md. Verifique dependências e registre a autorização explícita antes de implementar.

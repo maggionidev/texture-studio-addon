@@ -1,0 +1,24 @@
+ETAPA 17 — Otimização e estabilidade
+
+OBJETIVO
+Otimização e estabilidade conforme a visão do Texture Studio e o estado registrado no roadmap.
+
+DEPENDÊNCIAS
+Etapa 16 aprovada, conforme as dependências e antecipações registradas no roadmap.
+
+ESCOPO
+Testar 5/10/20/50 camadas, consumo memória 4K/8K quando seguro, atualizações incrementais, recarga, persistência, undo/redo, erros e limpeza de temporários. Corrigir regressões, melhorar UX sem mudar escopo.
+
+FORA DO ESCOPO E RESTRIÇÕES
+Limite-se ao escopo autorizado e às restrições de AGENTS.md.
+
+CRITÉRIOS DE ACEITAÇÃO
+Valide os resultados observáveis do roteiro abaixo.
+
+TESTES E VALIDAÇÃO
+Suite de regressão, tempos e memória observados, limitações documentadas, fluxo completo em cena de teste.
+
+ENTREGA
+Registre evidências e limitações, revise o diff, faça commit local e entregue ZIP instalável quando aplicável. Aguarde aprovação.
+
+Siga AGENTS.md e agent/CONTEXT_POLICY.md. Verifique dependências e registre a autorização explícita antes de implementar.

@@ -1,0 +1,24 @@
+ETAPA 09 — Decalques
+
+OBJETIVO
+Decalques conforme a visão do Texture Studio e o estado registrado no roadmap.
+
+DEPENDÊNCIAS
+Etapa 08 aprovada, conforme as dependências e antecipações registradas no roadmap.
+
+ESCOPO
+Decal Layer com PNG transparente e formatos compatíveis, posição, escala, rotação, opacidade, projeção localizada, gizmos quando viáveis, canais PBR e relevo. Evitar projeção no lado oposto. Preparar bake sem objetos auxiliares no material final.
+
+FORA DO ESCOPO E RESTRIÇÕES
+Limite-se ao escopo autorizado e às restrições de AGENTS.md.
+
+CRITÉRIOS DE ACEITAÇÃO
+Valide os resultados observáveis do roteiro abaixo.
+
+TESTES E VALIDAÇÃO
+Aplicar logo em cubo e cilindindro; alterar transformação e transparência; verificar lado oposto e persistência.
+
+ENTREGA
+Registre evidências e limitações, revise o diff, faça commit local e entregue ZIP instalável quando aplicável. Aguarde aprovação.
+
+Siga AGENTS.md e agent/CONTEXT_POLICY.md. Verifique dependências e registre a autorização explícita antes de implementar.

@@ -1,0 +1,27 @@
+ETAPA 16 — Perfis de exportação
+
+OBJETIVO
+Perfis de exportação conforme a visão do Texture Studio e o estado registrado no roadmap.
+
+DEPENDÊNCIAS
+Etapa 15 aprovada, conforme as dependências e antecipações registradas no roadmap.
+
+ESCOPO
+PBR genérico, Unity URP, Unreal e glTF/GLB. Consultar documentação oficial. ORM quando aplicável, Metallic/Smoothness para URP, inversão roughness e orientação normal conforme destino, espaços de cor e empacotamento. Compatibilidade exportador Blender glTF.
+
+No perfil PBR genérico, oferecer a exportação em um único ZIP com os mapas PBR selecionados. Permitir escolher a camada selecionada ou a pilha composta como origem do bake da etapa 14. Nomear os arquivos por canal para que o importador da etapa 13 reconheça o ZIP. Disponibilizar o fluxo no Workspace e na barra N.
+
+FORA DO ESCOPO E RESTRIÇÕES
+Limite-se ao escopo autorizado e às restrições de AGENTS.md.
+
+CRITÉRIOS DE ACEITAÇÃO
+Valide os resultados observáveis do roteiro abaixo.
+
+TESTES E VALIDAÇÃO
+Validar canais/pixels e nomes, reconstruir material e exportar GLB de teste; não afirmar teste em engines indisponíveis.
+Exportar uma camada isolada em ZIP e reimportar o arquivo diretamente no Texture Studio. Conferir o reconhecimento dos canais e a aparência da Fill Layer reconstruída. Verificar que o ZIP da pilha composta contém o resultado da mesclagem.
+
+ENTREGA
+Registre evidências e limitações, revise o diff, faça commit local e entregue ZIP instalável quando aplicável. Aguarde aprovação.
+
+Siga AGENTS.md e agent/CONTEXT_POLICY.md. Verifique dependências e registre a autorização explícita antes de implementar.
